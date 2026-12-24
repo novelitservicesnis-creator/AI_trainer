@@ -2,6 +2,10 @@
   <Folder Name="/Core/">
     <Project Path="PersonalAI.Console/PersonalAI.Console.csproj" />
     <Project Path="PersonalAI.Core/PersonalAI.Core.csproj" />
+    <Project Path="PersonalAI.Database/PersonalAI.Database.sqlproj">
+      <Build />
+      <Deploy />
+    </Project>
     <Project Path="PersonalAI.Repository/PersonalAI.Repository.csproj" />
   </Folder>
   <Project Path="PersonalAI.Api/PersonalAI.Api.csproj" />
