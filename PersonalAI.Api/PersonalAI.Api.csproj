@@ -1,0 +1,3 @@
+<Project Sdk='Microsoft.NET.Sdk.Web'><PropertyGroup><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup><ItemGroup>
+<ProjectReference Include="../PersonalAI.Repository/PersonalAI.Repository.csproj"/><PackageReference Include="AutoMapper" Version="16.3.0"/><PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.0.0"/>
+<PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.3.1"/></ItemGroup></Project>

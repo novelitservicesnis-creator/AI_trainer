@@ -1,0 +1,64 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "ALEX",
+    "version": "1"
+  },
+  "components": {
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "paths": {
+    "/api/assistant": {
+      "post": {
+        "security": [
+          {
+            "Bearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "prompt": {
+                    "type": "string"
+                  },
+                  "feedback": {
+                    "type": "string"
+                  },
+                  "interactionId": {
+                    "type": "string"
+                  },
+                  "correction": {
+                    "type": "string"
+                  },
+                  "tone": {
+                    "type": "string"
+                  },
+                  "length": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "prompt": "Fix the grammar: She dont have no time."
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Writing result or feedback receipt"
+          }
+        }
+      }
+    }
+  }
+}

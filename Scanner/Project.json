@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "projectName": "Process360",
+  "rootPath": "D:\\Psale_V2.0_Improve",
+  "projects": [
+    {
+      "name": "Process360Sales.Tests",
+      "path": "Process360Sales.Tests",
+      "manifest": "Process360Sales.Tests/Process360Sales.Tests.csproj",
+      "type": "DotNet",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "Process360Sales.Site",
+      "path": "Process360Sales.Site",
+      "manifest": "Process360Sales.Site/Process360Sales.Site.csproj",
+      "type": "AspNetCore",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "Process360Sales.Services",
+      "path": "Process360Sales.Services",
+      "manifest": "Process360Sales.Services/Process360Sales.Services.csproj",
+      "type": "DotNet",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "process360sales.react",
+      "path": "process360sales.react",
+      "manifest": "process360sales.react/package.json",
+      "type": "Node",
+      "enabled": true,
+      "frameworks": [
+        "react"
+      ]
+    },
+    {
+      "name": "Process360Sales.DTO",
+      "path": "Process360Sales.DTO",
+      "manifest": "Process360Sales.DTO/Process360Sales.DTO.csproj",
+      "type": "DotNet",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "Process360Sales.Core",
+      "path": "Process360Sales.Core",
+      "manifest": "Process360Sales.Core/Process360Sales.Core.csproj",
+      "type": "DotNet",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "Process360Sales.Api",
+      "path": "Process360Sales.Api",
+      "manifest": "Process360Sales.Api/Process360Sales.Api.csproj",
+      "type": "AspNetCore",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "Process360Sales",
+      "path": "Process360Sales",
+      "manifest": "Process360Sales/Process360Sales.csproj",
+      "type": "AspNetCore",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "Process360Automation.Worker",
+      "path": "Process360Automation/Process360Automation.Worker",
+      "manifest": "Process360Automation/Process360Automation.Worker/Process360Automation.Worker.csproj",
+      "type": "WorkerService",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "PythonCrawler",
+      "path": "Process360Automation/Process360Automation.Worker/PythonCrawler",
+      "manifest": "Process360Automation/Process360Automation.Worker/PythonCrawler/requirements.txt",
+      "type": "Python",
+      "enabled": true
+    },
+    {
+      "name": "Process360Automation.Web",
+      "path": "Process360Automation/Process360Automation.Web",
+      "manifest": "Process360Automation/Process360Automation.Web/Process360Automation.Web.csproj",
+      "type": "AspNetCore",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "Process360Automation.Infrastructure",
+      "path": "Process360Automation/Process360Automation.Infrastructure",
+      "manifest": "Process360Automation/Process360Automation.Infrastructure/Process360Automation.Infrastructure.csproj",
+      "type": "DotNet",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "Process360Automation.Domain",
+      "path": "Process360Automation/Process360Automation.Domain",
+      "manifest": "Process360Automation/Process360Automation.Domain/Process360Automation.Domain.csproj",
+      "type": "DotNet",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "LeadScraper",
+      "path": "Process360Automation/LeadScraper",
+      "manifest": "Process360Automation/LeadScraper/requirements.txt",
+      "type": "Python",
+      "enabled": true
+    }
+  ],
+  "solutions": [
+    "Process360Sales.Api.slnx",
+    "Process360Sales.react.slnx",
+    "Process360Sales.slnx",
+    "Process360Site.slnx",
+    "Process360Automation/Process360Automation.slnx"
+  ],
+  "languages": {
+    "CSharp": 509,
+    "JavaScript": 8,
+    "TypeScript": 373,
+    "SQL": 122,
+    "Python": 17
+  },
+  "databases": [],
+  "warnings": []
+}

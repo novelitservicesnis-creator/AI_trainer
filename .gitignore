@@ -1,0 +1,13 @@
+.vs/
+**/bin/
+**/obj/
+__pycache__/
+**/venv/
+**/.venv/
+Deployment/OllamaModels/
+*.pyc
+*.db
+*.sqlite*
+*.dbmdl
+*.jfm
+.env

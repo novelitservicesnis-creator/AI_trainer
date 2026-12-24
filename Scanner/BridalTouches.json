@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "projectName": "BridalTouches",
+  "rootPath": "D:\\BridalTouches",
+  "projects": [
+    {
+      "name": "Bridaltouches.Web",
+      "path": "trunk/Bridaltouches.Web",
+      "manifest": "trunk/Bridaltouches.Web/Bridaltouches.Web.csproj",
+      "type": "AspNetCore",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "BridalTouches.Repository",
+      "path": "trunk/BridalTouches.Repository",
+      "manifest": "trunk/BridalTouches.Repository/BridalTouches.Repository.csproj",
+      "type": "DotNet",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "BridalTouches.Core",
+      "path": "trunk/BridalTouches.Core",
+      "manifest": "trunk/BridalTouches.Core/BridalTouches.Core.csproj",
+      "type": "DotNet",
+      "enabled": true,
+      "language": "CSharp"
+    },
+    {
+      "name": "Bridaltouches.Api",
+      "path": "trunk/Bridaltouches.Api",
+      "manifest": "trunk/Bridaltouches.Api/Bridaltouches.Api.csproj",
+      "type": "AspNetCore",
+      "enabled": true,
+      "language": "CSharp"
+    }
+  ],
+  "solutions": [
+    "trunk/Bridaltouches.Api.sln",
+    "trunk/Bridaltouches.Web.sln"
+  ],
+  "languages": {
+    "SQL": 98,
+    "CSharp": 435,
+    "JavaScript": 15
+  },
+  "databases": [],
+  "warnings": []
+}
