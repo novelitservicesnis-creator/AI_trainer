@@ -1,0 +1,24 @@
+<Project>
+  <Sdk Name="Microsoft.Build.Sql" Version="2.4.0" />
+  <PropertyGroup>
+    <Name>PersonalAI.Database</Name>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql150DatabaseSchemaProvider</DSP>
+    <ModelCollation>1033, CI</ModelCollation>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <ProjectGuid>{95b177ac-9eb3-82a3-765c-f3f6f8cf5748}</ProjectGuid>
+    <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="dbo\" />
+    <Folder Include="dbo\Tables\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="dbo\Tables\Projects_1.sql" />
+    <Build Include="dbo\Tables\ErrorLogs_1.sql" />
+  </ItemGroup>
+  <Target Name="CopyDeploymentScript" AfterTargets="Build">
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/Deploy.ps1" DestinationFolder="$(TargetDir)" />
+  </Target>
+</Project>
