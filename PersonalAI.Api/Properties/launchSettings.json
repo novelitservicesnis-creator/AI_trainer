@@ -3,10 +3,11 @@
     "PersonalAI.Api": {
       "commandName": "Project",
       "launchBrowser": true,
+      "launchUrl": "swagger/index.html",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       },
-      "applicationUrl": "https://localhost:54891;http://localhost:54892"
+      "applicationUrl": "http://localhost:5078"
     }
   }
 }
